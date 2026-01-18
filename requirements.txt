@@ -1,0 +1,32 @@
+# Weather Data Pipeline - Requirements
+# Python 3.10+
+
+# Core Data Processing
+pandas==2.1.4
+numpy==1.26.2
+
+# API & Web
+requests==2.31.0
+
+# Database
+sqlalchemy==2.0.23
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.18.0
+
+# Jupyter
+jupyter==1.0.0
+notebook==7.0.6
+ipykernel==6.27.1
+
+# Airflow (Optional - comment out if RAM < 8GB)
+apache-airflow==2.8.0
+
+# Utilities
+python-dotenv==1.0.0
+pytz==2023.3
+
+# Testing (Optional)
+pytest==7.4.3

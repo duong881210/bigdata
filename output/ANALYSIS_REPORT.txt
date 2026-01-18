@@ -1,0 +1,64 @@
+
+============================================================
+WEATHER DATA ANALYSIS REPORT
+============================================================
+Generated: 2026-01-18 13:48:32
+
+DATASET OVERVIEW
+------------------------------------------------------------
+Total Records: 24
+Unique Cities: 4
+Date Range: 2026-01-16 to 2026-01-18
+
+TEMPERATURE STATISTICS
+------------------------------------------------------------
+Overall Average: 26.09°C
+Overall Min: 21.00°C
+Overall Max: 30.01°C
+Standard Deviation: 3.13°C
+
+TEMPERATURE BY CITY
+------------------------------------------------------------
+                   mean    min    max   std
+city                                       
+Can Tho           27.99  23.99  29.99  3.10
+Hanoi             23.17  21.00  24.00  1.33
+Ho Chi Minh City  28.54  25.60  30.01  2.28
+Turan             24.66  21.99  25.99  2.07
+
+HUMIDITY STATISTICS
+------------------------------------------------------------
+Overall Average: 68.67%
+Overall Min: 57.00%
+Overall Max: 94.00%
+
+WEATHER DISTRIBUTION
+------------------------------------------------------------
+weather_main
+Clouds    22
+Clear      2
+
+COMFORT CATEGORY DISTRIBUTION
+------------------------------------------------------------
+comfort_category
+Comfortable    12
+Humid           8
+Hot             4
+
+HIGHLIGHTS
+------------------------------------------------------------
+🔥 Hottest City: Ho Chi Minh City (28.54°C)
+❄️  Coldest City: Hanoi (23.17°C)
+💧 Most Humid: Hanoi (73.00%)
+🏜️  Driest: Ho Chi Minh City (64.33%)
+
+CHARTS GENERATED
+------------------------------------------------------------
+✅ output/01_temperature_by_city.png
+✅ output/02_temp_vs_humidity.png
+✅ output/03_weather_distribution.png
+✅ output/04_avg_temp_bar.png
+
+============================================================
+END OF REPORT
+============================================================
